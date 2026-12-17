@@ -3,9 +3,9 @@
   "scripts": {
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
     "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
-    "dev": "node init && next dev",
-    "build": "node init && next build",
-    "start": "node init && node .next/standalone/server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node .next/standalone/server.js"
   },
   "dependencies": {
     "@coral-xyz/anchor": "^0.30.0",
